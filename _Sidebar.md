@@ -1,5 +1,5 @@
-Astah
-Eclipse
-Git Bash
-GitHub
-Word
+* Astah
+* Eclipse
+* Git Bash
+* GitHub
+* Word
