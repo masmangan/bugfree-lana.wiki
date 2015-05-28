@@ -2,4 +2,4 @@ BibWord
 
 https://bibword.codeplex.com/releases/view/15852
 
-Obter o arquivo Styles, descompactar e copiar os arquivos ABNT para a pasta oculta AppData/Microsoft/Bibliografy em sua pasta de usuário.
+Obter o arquivo na referência Styles (styles.zip), descompactar e copiar os arquivos ABNT para a pasta oculta AppData/Microsoft/Bibliografy em sua pasta de usuário.
