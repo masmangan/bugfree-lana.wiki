@@ -8,4 +8,4 @@ O Astah Professional oferece: (a) geração de código a partir de modelos, (b) 
 
 ## Alternativas em Código Aberto
 
-Segundo a Wikipédia (http://en.wikipedia.org/wiki/List_of_Unified_Modeling_Language_tools), existem alternativas em código aberto. Destas, com versões distribuídas nos últimos dois anos (2014 e 2015): Edraw Max, Modelio, PlantUML, UML Designer e Papyrus.
+Segundo a Wikipédia (http://en.wikipedia.org/wiki/List_of_Unified_Modeling_Language_tools), existem alternativas ao Astah em código aberto. Destas, com versões distribuídas nos últimos dois anos (2014 e 2015): Edraw Max, Modelio, PlantUML, UML Designer e Papyrus.
