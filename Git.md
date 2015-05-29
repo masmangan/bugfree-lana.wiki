@@ -5,7 +5,11 @@
 ## Configurar proxy
     git config http.proxy http://proxy
 
-Para encontrar o endereço e porta de seu servidor proxy, consulte a configuração de um navegador Web ou contacte a administração de sua rede. No Chrome: abrir o endereço: chrome://settings/.
+Para encontrar o endereço e porta de seu servidor proxy, consulte a configuração de um navegador Web ou contacte a administração de sua rede. 
+
+No Chrome: abrir o endereço: chrome://settings/.
+
+No Firefox: Opções, Rede, Configurar Conexão, Configuração manual de proxy
 
 
 http://superuser.com/questions/346372/how-do-i-know-what-proxy-server-im-using
