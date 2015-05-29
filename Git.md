@@ -1,6 +1,16 @@
+
+## Consultar configurações
+    git config -l
+
 ## Configurar proxy
+    git config http.proxy http://proxy
+
+Para encontrar o endereço e porta de seu servidor proxy, consulte a configuração de um navegador Web ou contacte a administração de sua rede.
+http://superuser.com/questions/346372/how-do-i-know-what-proxy-server-im-using
 
 ## Configurar usuário
+    git config --global user.name "Dilma Roussef"
+    git config --global user.name dilma@outlook.com
 
 ## Configurar credenciais
 
