@@ -16,7 +16,7 @@ http://superuser.com/questions/346372/how-do-i-know-what-proxy-server-im-using
 
 ## Configurar usuário
     git config --global user.name "Dilma Roussef"
-    git config --global user.name dilma@outlook.com
+    git config --global user.email dilma@outlook.com
 
 ## Configurar credenciais
 
